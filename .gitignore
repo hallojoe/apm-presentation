@@ -1,0 +1,17 @@
+# Optional team AI setup: run `apm install` to opt in.
+# Commit apm.yml, apm.lock.yaml and authored content under .apm/.
+
+# Downloaded dependencies and machine-local APM state.
+/apm_modules/
+/.apm-local/
+
+# Generated agent skills, plugins and local configuration.
+# Keep team-authored APM content in .apm/, not these output folders.
+/.agents/
+/.claude/
+/.codex/
+/.github/copilot/
+
+
+# APM dependencies
+apm_modules/

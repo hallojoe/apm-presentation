@@ -1,0 +1,20 @@
+name: apm-presentation
+version: 1.0.0
+description: APM setup for presentation.
+author: Casper Korsgaard
+# Which agent platforms to deploy to.
+# Resolution order: --target flag > this field > 'apm config set target'
+# > auto-detect from filesystem.
+# Accepted values: agent-skills, antigravity, claude, codex, copilot, cursor, gemini, grok-bot, grok-build, hermes, kiro, opencode, windsurf
+targets:
+- claude
+- codex
+dependencies:
+  apm:
+    # .NET: C#, refactoring, MSBuild, SDK setup and breaking changes.
+    - dotnet/skills/plugins/dotnet
+    # Aspire: app setup, orchestration, monitoring and deployment workflows.
+    - microsoft/aspire-skills
+  mcp: []
+includes: auto
+scripts: {}
