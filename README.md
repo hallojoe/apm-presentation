@@ -1,8 +1,10 @@
 # APM — Like npm for agentic things
 
-A KMD-branded, 17-slide web presentation about Microsoft Agent Package Manager. Designed for an 19-minute team session, including discussion. Slide 16 is an untimed resource appendix; slide 17 closes with Casper Korsgaard’s website and a scannable deck QR.
+A KMD-branded, 19-slide web presentation about Microsoft Agent Package Manager. Designed for a 21-minute team session, including discussion. Slide 18 is an untimed resource appendix; slide 19 closes with Casper Korsgaard’s website and a scannable deck QR.
 
 The opening explains APM through the npm analogy (manifest, install command, lockfile). The six capability slides use concrete house-rules, saved-request, recipe, reviewer-hat, connection and toolkit examples. Slides 3 and 11 make `apm.yml` the narrative anchor: a complete manifest, field-by-field explanation, and a mapping to all six capabilities. Download the example from slide 3 or use `assets/example-apm.yml`. It is an illustrative configuration referencing real packages, not an existing KMD setup.
+
+Slides 14–15 compare committing the installed agent setup with an opt-in workflow, then show this repository’s `.gitignore` policy and onboarding responsibilities. The proposed team pilot follows on slide 16.
 
 ## Present
 
@@ -14,7 +16,7 @@ The opening explains APM through the npm analogy (manifest, install command, loc
 - Slide 12 has a four-step, copyable walkthrough. It does not execute commands.
 - Browser printing produces a landscape handout.
 
-The talk totals 19 minutes. Speaker notes include suggested time and elapsed starting time. All examples of team policies, the review agent, and the finding are illustrative, not existing KMD policy or a real audit. APM commands are documentation-checked examples and have not been integration-tested by installing packages.
+The talk totals 21 minutes. Speaker notes include suggested time and elapsed starting time. All examples of team policies, the review agent, and the finding are illustrative, not existing KMD policy or a real audit. APM commands are documentation-checked examples and have not been integration-tested by installing packages.
 
 ## Develop and deploy
 
